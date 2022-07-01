@@ -44,7 +44,7 @@
 
 使用如上任意一种方法运行程序后，您将看到如下界面：
 
-<img src="screenshots/emptyWindow.png" alt="emptyWindow" style="zoom:50%;" />
+<img src="https://github.com/GoodCoder666/AccountBook/blob/main/screenshots/emptyWindow.png?raw=true" alt="emptyWindow" style="zoom:50%;" />
 
 此时，就可以开始工作了。
 
