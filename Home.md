@@ -1,1 +1,1 @@
-Welcome to the AccountBook wiki!
+欢迎使用AccountBook wiki！
